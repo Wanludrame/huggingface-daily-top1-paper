@@ -2,6 +2,7 @@
 
 | 日期 Date | 论文 Paper |
 |-----------|-----------|
+| 2026-12-02 | [Freehand: The Bitter Lesson Comes to Agent Harnesses](papers/2026-12-02.md) |
 | 2026-12-01 | [AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?](papers/2026-12-01.md) |
 | 2026-11-30 | [EponaX: Recipes for Training and Deploying World-Action Models in the Real World](papers/2026-11-30.md) |
 | 2026-11-27 | [Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability](papers/2026-11-27.md) |

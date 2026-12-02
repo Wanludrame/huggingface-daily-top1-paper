@@ -13,6 +13,7 @@ Dates use UTC: the daily 07:00 China-time run fetches the previous UTC date; dat
 
 | 日期 Date | 论文 Paper |
 |-----------|-----------|
+| 2026-12-02 | [Freehand: The Bitter Lesson Comes to Agent Harnesses](papers/2026-12-02.md) |
 | 2026-12-01 | [AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?](papers/2026-12-01.md) |
 | 2026-11-30 | [EponaX: Recipes for Training and Deploying World-Action Models in the Real World](papers/2026-11-30.md) |
 | 2026-11-27 | [Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability](papers/2026-11-27.md) |
@@ -22,7 +23,6 @@ Dates use UTC: the daily 07:00 China-time run fetches the previous UTC date; dat
 | 2026-11-23 | [cmHC: Balancing Stream Mixing in Hyper-Connections via Geometric Contraction](papers/2026-11-23.md) |
 | 2026-11-20 | [WeVisForensics: Self-Evolving Agent for Omni AI-Generated Video Detection](papers/2026-11-20.md) |
 | 2026-11-19 | [Jeveration: System One Models Now Generate](papers/2026-11-19.md) |
-| 2026-11-18 | [TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks](papers/2026-11-18.md) |
 
 [All Papers / 完整目录 →](CATALOG.md)
 
