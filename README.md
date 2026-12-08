@@ -13,6 +13,7 @@ Dates use UTC: the daily 07:00 China-time run fetches the previous UTC date; dat
 
 | 日期 Date | 论文 Paper |
 |-----------|-----------|
+| 2026-12-08 | [Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming](papers/2026-12-08.md) |
 | 2026-12-07 | [ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments](papers/2026-12-07.md) |
 | 2026-12-04 | [Time to Ground: Can GUI Grounding Match Human Efficiency?](papers/2026-12-04.md) |
 | 2026-12-03 | [EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments](papers/2026-12-03.md) |
@@ -22,7 +23,6 @@ Dates use UTC: the daily 07:00 China-time run fetches the previous UTC date; dat
 | 2026-11-27 | [Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability](papers/2026-11-27.md) |
 | 2026-11-26 | [Real2SimLab: A Unified Platform for Real-to-Simulation Transfer](papers/2026-11-26.md) |
 | 2026-11-25 | [Antom 3-in-1 Transformer: A Payment Foundation Model](papers/2026-11-25.md) |
-| 2026-11-24 | [Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control](papers/2026-11-24.md) |
 
 [All Papers / 完整目录 →](CATALOG.md)
 

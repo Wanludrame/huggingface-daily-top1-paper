@@ -2,6 +2,7 @@
 
 | 日期 Date | 论文 Paper |
 |-----------|-----------|
+| 2026-12-08 | [Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming](papers/2026-12-08.md) |
 | 2026-12-07 | [ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments](papers/2026-12-07.md) |
 | 2026-12-04 | [Time to Ground: Can GUI Grounding Match Human Efficiency?](papers/2026-12-04.md) |
 | 2026-12-03 | [EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments](papers/2026-12-03.md) |
