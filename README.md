@@ -13,6 +13,7 @@ At 07:00 Beijing time, the daily job checks the seven UTC dates ending yesterday
 
 | 日期 Date | 论文 Paper |
 |-----------|-----------|
+| 2026-12-14 | [LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence](papers/2026-12-14.md) |
 | 2026-12-11 | [3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications](papers/2026-12-11.md) |
 | 2026-12-10 | [Coding2Anything](papers/2026-12-10.md) |
 | 2026-12-09 | [ECOS: Exploration-Calibrated On-Policy Self-Distillation](papers/2026-12-09.md) |
@@ -22,7 +23,6 @@ At 07:00 Beijing time, the daily job checks the seven UTC dates ending yesterday
 | 2026-12-03 | [EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments](papers/2026-12-03.md) |
 | 2026-12-02 | [Freehand: The Bitter Lesson Comes to Agent Harnesses](papers/2026-12-02.md) |
 | 2026-12-01 | [AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?](papers/2026-12-01.md) |
-| 2026-11-30 | [EponaX: Recipes for Training and Deploying World-Action Models in the Real World](papers/2026-11-30.md) |
 
 [All Papers / 完整目录 →](CATALOG.md)
 
