@@ -4,8 +4,8 @@
 
 Daily automatic fetch of the #1 trending paper from [HuggingFace Daily Papers](https://huggingface.co/papers), with AI-generated in-depth analysis in Chinese.
 
-日期按 UTC 计算：北京时间每日 07:00 抓取前一 UTC 日期的论文；无论文的日期自动跳过。
-Dates use UTC: the daily 07:00 China-time run fetches the previous UTC date; dates without papers are skipped.
+北京时间每天 07:00 检查截至前一天的 7 个 UTC 日期，补齐缺失的每日榜首解读。已有解读和无论文的日期会自动跳过。
+At 07:00 Beijing time, the daily job checks the seven UTC dates ending yesterday and backfills missing top-paper readings. It skips existing readings and days without papers.
 
 ---
 
@@ -13,6 +13,9 @@ Dates use UTC: the daily 07:00 China-time run fetches the previous UTC date; dat
 
 | 日期 Date | 论文 Paper |
 |-----------|-----------|
+| 2026-12-11 | [3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications](papers/2026-12-11.md) |
+| 2026-12-10 | [Coding2Anything](papers/2026-12-10.md) |
+| 2026-12-09 | [ECOS: Exploration-Calibrated On-Policy Self-Distillation](papers/2026-12-09.md) |
 | 2026-12-08 | [Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming](papers/2026-12-08.md) |
 | 2026-12-07 | [ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments](papers/2026-12-07.md) |
 | 2026-12-04 | [Time to Ground: Can GUI Grounding Match Human Efficiency?](papers/2026-12-04.md) |
@@ -20,9 +23,6 @@ Dates use UTC: the daily 07:00 China-time run fetches the previous UTC date; dat
 | 2026-12-02 | [Freehand: The Bitter Lesson Comes to Agent Harnesses](papers/2026-12-02.md) |
 | 2026-12-01 | [AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?](papers/2026-12-01.md) |
 | 2026-11-30 | [EponaX: Recipes for Training and Deploying World-Action Models in the Real World](papers/2026-11-30.md) |
-| 2026-11-27 | [Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability](papers/2026-11-27.md) |
-| 2026-11-26 | [Real2SimLab: A Unified Platform for Real-to-Simulation Transfer](papers/2026-11-26.md) |
-| 2026-11-25 | [Antom 3-in-1 Transformer: A Payment Foundation Model](papers/2026-11-25.md) |
 
 [All Papers / 完整目录 →](CATALOG.md)
 

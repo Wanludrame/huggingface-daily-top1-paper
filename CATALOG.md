@@ -2,6 +2,9 @@
 
 | 日期 Date | 论文 Paper |
 |-----------|-----------|
+| 2026-12-11 | [3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications](papers/2026-12-11.md) |
+| 2026-12-10 | [Coding2Anything](papers/2026-12-10.md) |
+| 2026-12-09 | [ECOS: Exploration-Calibrated On-Policy Self-Distillation](papers/2026-12-09.md) |
 | 2026-12-08 | [Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming](papers/2026-12-08.md) |
 | 2026-12-07 | [ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments](papers/2026-12-07.md) |
 | 2026-12-04 | [Time to Ground: Can GUI Grounding Match Human Efficiency?](papers/2026-12-04.md) |
