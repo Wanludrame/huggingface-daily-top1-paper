@@ -13,6 +13,7 @@ At 07:00 Beijing time, the daily job checks the seven UTC dates ending yesterday
 
 | 日期 Date | 论文 Paper |
 |-----------|-----------|
+| 2026-12-16 | [360°-JEPA: Latent Prediction Is All You Need](papers/2026-12-16.md) |
 | 2026-12-15 | [OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics](papers/2026-12-15.md) |
 | 2026-12-14 | [LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence](papers/2026-12-14.md) |
 | 2026-12-11 | [3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications](papers/2026-12-11.md) |
@@ -22,7 +23,6 @@ At 07:00 Beijing time, the daily job checks the seven UTC dates ending yesterday
 | 2026-12-07 | [ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments](papers/2026-12-07.md) |
 | 2026-12-04 | [Time to Ground: Can GUI Grounding Match Human Efficiency?](papers/2026-12-04.md) |
 | 2026-12-03 | [EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments](papers/2026-12-03.md) |
-| 2026-12-02 | [Freehand: The Bitter Lesson Comes to Agent Harnesses](papers/2026-12-02.md) |
 
 [All Papers / 完整目录 →](CATALOG.md)
 
