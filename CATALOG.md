@@ -2,6 +2,7 @@
 
 | 日期 Date | 论文 Paper |
 |-----------|-----------|
+| 2026-12-17 | [Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI](papers/2026-12-17.md) |
 | 2026-12-16 | [360°-JEPA: Latent Prediction Is All You Need](papers/2026-12-16.md) |
 | 2026-12-15 | [OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics](papers/2026-12-15.md) |
 | 2026-12-14 | [LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence](papers/2026-12-14.md) |
