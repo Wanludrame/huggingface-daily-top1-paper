@@ -4,8 +4,8 @@
 
 Daily automatic fetch of the #1 trending paper from [HuggingFace Daily Papers](https://huggingface.co/papers), with AI-generated in-depth analysis in Chinese.
 
-北京时间每天 07:00 检查截至前一天的 7 个 UTC 日期，补齐缺失的每日榜首解读。已有解读和无论文的日期会自动跳过。
-At 07:00 Beijing time, the daily job checks the seven UTC dates ending yesterday and backfills missing top-paper readings. It skips existing readings and days without papers.
+北京时间每天 07:00 检查截至前一天的 30 个 UTC 日期，补齐缺失的每日榜首解读。已有解读和无论文的日期会自动跳过。
+At 07:00 Beijing time, the daily job checks the 30 UTC dates ending yesterday and backfills missing top-paper readings. It skips existing readings and days without papers.
 
 ---
 
@@ -13,16 +13,16 @@ At 07:00 Beijing time, the daily job checks the seven UTC dates ending yesterday
 
 | 日期 Date | 论文 Paper |
 |-----------|-----------|
+| 2026-12-28 | [One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction](papers/2026-12-28.md) |
+| 2026-12-25 | [3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](papers/2026-12-25.md) |
+| 2026-12-24 | [WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](papers/2026-12-24.md) |
+| 2026-12-23 | [WorkX: A Privacy-first and Cost-efficient AI Assistant](papers/2026-12-23.md) |
+| 2026-12-22 | [Self-Managing Agent Teams Achieve Collective Intelligence](papers/2026-12-22.md) |
+| 2026-12-21 | [Demystifying Thinking With Images](papers/2026-12-21.md) |
+| 2026-12-18 | [AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks](papers/2026-12-18.md) |
 | 2026-12-17 | [Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI](papers/2026-12-17.md) |
 | 2026-12-16 | [360°-JEPA: Latent Prediction Is All You Need](papers/2026-12-16.md) |
 | 2026-12-15 | [OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics](papers/2026-12-15.md) |
-| 2026-12-14 | [LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence](papers/2026-12-14.md) |
-| 2026-12-11 | [3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications](papers/2026-12-11.md) |
-| 2026-12-10 | [Coding2Anything](papers/2026-12-10.md) |
-| 2026-12-09 | [ECOS: Exploration-Calibrated On-Policy Self-Distillation](papers/2026-12-09.md) |
-| 2026-12-08 | [Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming](papers/2026-12-08.md) |
-| 2026-12-07 | [ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments](papers/2026-12-07.md) |
-| 2026-12-04 | [Time to Ground: Can GUI Grounding Match Human Efficiency?](papers/2026-12-04.md) |
 
 [All Papers / 完整目录 →](CATALOG.md)
 
