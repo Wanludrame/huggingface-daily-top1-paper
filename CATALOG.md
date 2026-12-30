@@ -2,6 +2,7 @@
 
 | 日期 Date | 论文 Paper |
 |-----------|-----------|
+| 2026-12-30 | [YiMu: Direct Your Avatar in Real Time with Versatile Control](papers/2026-12-30.md) |
 | 2026-12-29 | [LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex](papers/2026-12-29.md) |
 | 2026-12-28 | [One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction](papers/2026-12-28.md) |
 | 2026-12-25 | [3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](papers/2026-12-25.md) |

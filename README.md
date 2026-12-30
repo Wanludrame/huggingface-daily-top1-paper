@@ -13,6 +13,7 @@ At 07:00 Beijing time, the daily job checks the 30 UTC dates ending yesterday an
 
 | 日期 Date | 论文 Paper |
 |-----------|-----------|
+| 2026-12-30 | [YiMu: Direct Your Avatar in Real Time with Versatile Control](papers/2026-12-30.md) |
 | 2026-12-29 | [LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex](papers/2026-12-29.md) |
 | 2026-12-28 | [One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction](papers/2026-12-28.md) |
 | 2026-12-25 | [3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](papers/2026-12-25.md) |
@@ -22,7 +23,6 @@ At 07:00 Beijing time, the daily job checks the 30 UTC dates ending yesterday an
 | 2026-12-21 | [Demystifying Thinking With Images](papers/2026-12-21.md) |
 | 2026-12-18 | [AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks](papers/2026-12-18.md) |
 | 2026-12-17 | [Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI](papers/2026-12-17.md) |
-| 2026-12-16 | [360°-JEPA: Latent Prediction Is All You Need](papers/2026-12-16.md) |
 
 [All Papers / 完整目录 →](CATALOG.md)
 
