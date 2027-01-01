@@ -2,6 +2,7 @@
 
 | 日期 Date | 论文 Paper |
 |-----------|-----------|
+| 2027-01-01 | [DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models](papers/2027-01-01.md) |
 | 2026-12-31 | [WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations](papers/2026-12-31.md) |
 | 2026-12-30 | [YiMu: Direct Your Avatar in Real Time with Versatile Control](papers/2026-12-30.md) |
 | 2026-12-29 | [LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex](papers/2026-12-29.md) |
